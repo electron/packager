@@ -49,7 +49,7 @@
     "galactus": "^2.0.2",
     "graceful-fs": "^4.2.11",
     "junk": "^4.0.1",
-    "plist": "^3.1.0",
+    "plist": "^5.0.1",
     "resedit": "^2.0.3",
     "semver": "^7.7.2",
     "yargs-parser": "^22.0.0"
