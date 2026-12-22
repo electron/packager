@@ -4,7 +4,8 @@ import fs from 'graceful-fs';
 import { promisifiedGracefulFs } from './util.js';
 import crypto from 'node:crypto';
 import path from 'node:path';
-import plist, { PlistObject, PlistValue } from 'plist';
+import * as plist from 'plist';
+import type { PlistValue } from 'plist';
 import { notarize, NotarizeOptions } from '@electron/notarize';
 import { ElectronMacPlatform, sign, SignOptions } from '@electron/osx-sign';
 import { spawn } from '@malept/cross-spawn-promise';
@@ -128,6 +129,8 @@ async function writeIntegrityDigest(
     await handle.close();
   }
 }
+
+type PlistObject = { [key: string]: PlistValue };
 
 type BasePList = {
   CFBundleDisplayName: string;
