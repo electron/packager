@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 
-import plist from 'plist';
+import * as plist from 'plist';
 import semver from 'semver';
 
 // `actool` is not guaranteed to produce a byte-identical `Assets.car` across

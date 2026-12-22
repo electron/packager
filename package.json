@@ -59,7 +59,6 @@
     "@types/debug": "^4.1.12",
     "@types/graceful-fs": "^4.1.9",
     "@types/node": "~22.10.7",
-    "@types/plist": "^3.0.5",
     "@types/semver": "^7.7.0",
     "@types/yargs-parser": "^21.0.3",
     "husky": "^9.1.7",

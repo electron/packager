@@ -14,11 +14,12 @@ import {
   it,
   parseHelperInfoPlist,
   parseInfoPlist,
+  type PlistObject,
 } from './utils.js';
 import { OfficialArch, OfficialPlatform, Options } from '../src/types.js';
 import { extractFile } from '@electron/asar';
 import { createDownloadOpts, downloadElectronZip } from '../src/download.js';
-import plist, { PlistObject } from 'plist';
+import * as plist from 'plist';
 import { filterCFBundleIdentifier, MacApp } from '../src/mac.js';
 
 import { NtExecutable, NtExecutableResource, Resource } from 'resedit';

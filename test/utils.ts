@@ -2,11 +2,14 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
-import plist, { PlistObject } from 'plist';
+import * as plist from 'plist';
+import type { PlistValue } from 'plist';
 import { it as originalIt } from 'vitest';
 import type { ProcessedOptionsWithSinglePlatformArch, Options } from '../src/types.js';
 import { isPlatformMac, sanitizeAppName } from '../src/common.js';
 import config from './config.json' with { type: 'json' };
+
+export type PlistObject = { [key: string]: PlistValue };
 
 export function generateResourcesPath(
   opts: Pick<ProcessedOptionsWithSinglePlatformArch, 'name' | 'platform'>,
